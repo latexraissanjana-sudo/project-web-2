@@ -1,0 +1,6 @@
+{
+  "name": "XAI Fraud Detection",
+  "description": "Explainable AI fraud detection workbench with Logistic Regression, Random Forest, Gradient Boosting, and exact 256-subset Shapley explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
