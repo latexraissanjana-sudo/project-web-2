@@ -171,13 +171,22 @@ export default function App() {
           <div>RIT Hassan · Dept. of ISE</div>
           <div>Exact 256-subset Shapley</div>
         </div>
-        <a
-          href="/assets/XAI_Fraud_Detection_User_Guide.pdf"
-          download="XAI_Fraud_Detection_User_Guide.pdf"
-          className="inline-block text-accent font-medium hover:underline"
-        >
-          Download User Guide (PDF)
-        </a>
+        <div className="flex flex-col gap-1">
+          <a
+            href="/assets/XAI_Fraud_Detection_Teacher_Demo_Script.pdf"
+            download="XAI_Fraud_Detection_Teacher_Demo_Script.pdf"
+            className="inline-block text-accent font-medium hover:underline"
+          >
+            Teacher Demo Script (PDF)
+          </a>
+          <a
+            href="/assets/XAI_Fraud_Detection_User_Guide.pdf"
+            download="XAI_Fraud_Detection_User_Guide.pdf"
+            className="inline-block text-ink-secondary hover:text-ink hover:underline"
+          >
+            Download User Guide (PDF)
+          </a>
+        </div>
       </div>
     </div>
   );

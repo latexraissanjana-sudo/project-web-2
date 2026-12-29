@@ -8,6 +8,7 @@ interface ReportViewProps {
 
 const PDF_PATH = '/assets/aistudio/XAI_Fraud_Detection_Report_v3_updated_code_ea5075e7.pdf';
 const GUIDE_PDF_PATH = '/assets/XAI_Fraud_Detection_User_Guide.pdf';
+const DEMO_PDF_PATH = '/assets/XAI_Fraud_Detection_Teacher_Demo_Script.pdf';
 
 export function ReportView({ overview }: ReportViewProps) {
   const ref = overview.offline_reference;
@@ -25,12 +26,20 @@ export function ReportView({ overview }: ReportViewProps) {
 
         <div className="flex flex-wrap items-center gap-2 self-start">
           <a
-            href={GUIDE_PDF_PATH}
-            download="XAI_Fraud_Detection_User_Guide.pdf"
+            href={DEMO_PDF_PATH}
+            download="XAI_Fraud_Detection_Teacher_Demo_Script.pdf"
             className="inline-flex items-center gap-2 px-4 py-2 text-xs font-medium text-white bg-accent rounded-lg hover:bg-accent-hover transition-colors whitespace-nowrap shrink-0"
           >
             <FileText className="h-3.5 w-3.5" />
-            Download Simple Guide (PDF)
+            Teacher Demo Script (PDF)
+          </a>
+          <a
+            href={GUIDE_PDF_PATH}
+            download="XAI_Fraud_Detection_User_Guide.pdf"
+            className="inline-flex items-center gap-2 px-4 py-2 text-xs font-medium border border-line bg-surface rounded-lg text-ink hover:bg-slate-50 whitespace-nowrap shrink-0"
+          >
+            <FileText className="h-3.5 w-3.5 text-accent" />
+            Simple Guide (PDF)
           </a>
           <a
             href={PDF_PATH}
@@ -39,7 +48,7 @@ export function ReportView({ overview }: ReportViewProps) {
             className="inline-flex items-center gap-2 px-4 py-2 text-xs font-medium border border-line bg-surface rounded-lg text-ink hover:bg-slate-50 whitespace-nowrap shrink-0"
           >
             <FileText className="h-3.5 w-3.5 text-accent" />
-            Open Original PDF
+            Original Report
           </a>
         </div>
       </div>
